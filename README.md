@@ -8,4 +8,4 @@ I also printed a number of outdated business cards with the old domain. So it th
 
 Dont waste time with the old,
 Check out the new:
-[https://ariadneleather.ca](#AriadneLeather.ca)
+[AriadneLeather.ca](https://ariadneleather.ca)
